@@ -1,5 +1,5 @@
 // CSC 134
-// M6HW1
+// M6HW1 - GOLD
 // Ian Fox
 // 12-4-2026
 #include <iostream>
